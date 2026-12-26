@@ -1,35 +1,51 @@
-# Hi, I'm Arambh 
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Arambh Mani | Backend, systems and full-stack development" width="100%" />
+</p>
 
-I'm a **Computer Science and Engineering** student, passionate about **blockchain** technology, **Web3**, and **smart contract development**. I’m always diving deep into new tech, exploring **Rust**, **Solana**, and **Python** for various projects.
+<p align="center">
+  <a href="https://arambhmani.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-211820?style=flat-square&logo=vercel&logoColor=F6C8B5"></a>
+  <a href="https://linkedin.com/in/arambh-mani"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-211820?style=flat-square&logo=linkedin&logoColor=F6C8B5"></a>
+  <a href="mailto:arambhmani@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-211820?style=flat-square&logo=maildotru&logoColor=F6C8B5"></a>
+  <a href="https://x.com/ghostgamer6969"><img alt="X" src="https://img.shields.io/badge/X-211820?style=flat-square&logo=x&logoColor=F6C8B5"></a>
+  <a href="https://github.com/sponsors/GhostGamer6969"><img alt="Sponsor" src="https://img.shields.io/badge/Sponsor-211820?style=flat-square&logo=githubsponsors&logoColor=F6C8B5"></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GhostGamer6969/GhostGamer6969/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GhostGamer6969/GhostGamer6969/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GhostGamer6969/GhostGamer6969/output/github-contribution-grid-snake.svg">
-</picture>
+### `$ whoami`
 
-### Currently working on:
-- **Solana-based password manager** to store passwords securely on the blockchain.
-- **Telegram bot** using **FUSE** to sync documents and manage local storage with **Telethon**.
-- Exploring decentralized storage solutions with **IPFS** and **Avalanche**.
+I'm Arambh, a final-year CSE student interested in backend engineering, systems programming, and developer tools. I enjoy understanding how software works under the hood and building things that solve real problems.
 
-### What I’m learning:
-- Rust for Solana smart contracts.
-- How to integrate **IPFS** into decentralized apps.
-- Building **decentralized web hosting** solutions with **Solana**.
+Previously, I interned at **Jio**, where I worked on internal security services using Python, FastAPI, and PostgreSQL.
 
-I'm always up for a challenge, whether it's building a new decentralized app or integrating innovative tech into real-world projects. Feel free to check out my repositories and reach out if you’d like to collaborate! 🚀
+Currently sharpening my C++ fundamentals, exploring system design, and looking for software engineering internships and 2027 graduate roles.
 
+### `$ cat stack`
 
-## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/god_knows_arambh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arambh-mani) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ghostgamer6969) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@ghostgamer6969) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arambhmani@outlook.com) 
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python · C++ · Rust · Go · JavaScript/TypeScript · Java |
+| Backend | FastAPI · Django · Node.js |
+| Data | PostgreSQL · SQLite · Redis |
+| Frontend | React · Svelte · Next.js |
+| Tooling | Linux · Docker · Git · Nginx |
 
-# Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![SvelteKit](https://img.shields.io/badge/sveltekit-%23ff3e00.svg?style=for-the-badge&logo=svelte&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-# GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=ghostgamer6969&theme=dark&hide_border=true)<br/>
+### `$ cat interests`
 
-# Support my projects
+- Backend architecture, APIs and distributed systems
+- Systems programming and performance
+- Open-source software and Linux tooling
+- Applied AI and automation
 
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-%23ea4aaa?logo=github&style=for-the-badge)](https://github.com/sponsors/GhostGamer6969)<br/>
-[![Buy Me a Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=☕&slug=GhostGamer&button_colour=FF5F5F&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://www.buymeacoffee.com/GhostGamer)
+<!-- Featured projects: add once the project shortlist is finalized. -->
+
+<details>
+<summary>Other work &amp; links</summary>
+
+I've also explored Solana and decentralized applications, built a password-manager prototype, and experimented with document synchronization and local tooling.
+
+[Instagram](https://instagram.com/god_knows_arambh) · [LeetCode](https://leetcode.com/u/GhostGamer) · [YouTube](https://youtube.com/@ghostgamer6969) · [Buy me a coffee](https://www.buymeacoffee.com/GhostGamer)
+
+</details>
+
+---
+
+<p align="center"><sub>Built with curiosity, caffeine, and Arch Linux.</sub></p>

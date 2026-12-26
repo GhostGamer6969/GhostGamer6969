@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+  <title id="title">Arambh Mani — developer profile</title>
+  <desc id="desc">A rose-accented dark technical console with Arambh's name, backend and systems interests, and an abstract connected-node pattern.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#211820"/>
+      <stop offset="1" stop-color="#100f15"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="37%" r="75%">
+      <stop offset="0" stop-color="#d55564" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#d55564" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a88b9c" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="outer"><rect width="1120" height="320" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#outer)">
+    <rect width="1120" height="320" fill="url(#bg)"/>
+    <rect width="1120" height="320" fill="url(#grid)"/>
+    <rect width="1120" height="320" fill="url(#glow)"/>
+    <rect x="18" y="18" width="1084" height="284" rx="10" fill="none" stroke="#58414f" stroke-width="1"/>
+    <g font-family="DejaVu Sans Mono, Consolas, monospace">
+      <circle cx="43" cy="42" r="4" fill="#d55564"/>
+      <circle cx="57" cy="42" r="4" fill="#8c6f84"/>
+      <circle cx="71" cy="42" r="4" fill="#58414f"/>
+      <text x="88" y="46" fill="#b29aa8" font-size="12" letter-spacing="1.4">~/profile</text>
+      <text x="1076" y="46" fill="#b29aa8" font-size="12" text-anchor="end" letter-spacing="1.4">INDIA  /  2027</text>
+      <path d="M30 60H1090" stroke="#58414f"/>
+      <text x="48" y="96" fill="#f0a0a9" font-size="13" letter-spacing="2.4">01 / SOFTWARE ENGINEERING</text>
+      <text x="47" y="159" font-family="DejaVu Sans, system-ui, sans-serif" font-weight="700" font-size="59" letter-spacing="-.8" fill="#f7e8e0">Arambh Mani</text>
+      <rect x="49" y="180" width="60" height="3" rx="1.5" fill="#d55564"/>
+      <text x="49" y="212" fill="#e8ced0" font-size="18">backend  /  systems  /  full-stack</text>
+      <text x="49" y="241" fill="#b29aa8" font-size="13">B.Tech CSE '27   ·   Arch Linux enthusiast</text>
+      <rect x="48" y="260" width="272" height="24" rx="12" fill="#2c202d" stroke="#62414f"/>
+      <circle cx="64" cy="272" r="4" fill="#84c19d"/>
+      <text x="76" y="276.5" fill="#f3d1cb" font-size="11.6" letter-spacing=".2">OPEN TO GRADUATE ROLES</text>
+      <g transform="translate(660 84)">
+        <rect width="410" height="191" rx="10" fill="#16131b" stroke="#634554"/>
+        <rect width="410" height="32" rx="10" fill="#2a202c"/>
+        <path d="M0 32H410" stroke="#634554"/>
+        <text x="16" y="21" fill="#d6b4c1" font-size="11" letter-spacing="1.5">WORKBENCH / STACK</text>
+        <text x="394" y="21" fill="#f0a0a9" font-size="11" text-anchor="end">[ READY ]</text>
+        <g fill="none" stroke="#bb7e91" stroke-width="1.4" opacity=".8">
+          <path d="M36 67H105L130 88H200"/>
+          <path d="M36 108H111L130 88"/>
+          <path d="M36 149H105L130 128H200"/>
+          <path d="M130 88V128M200 88H270L289 67H373M200 128H270L289 149H373"/>
+          <path d="M270 88V128" stroke-dasharray="3 5"/>
+        </g>
+        <g fill="#d55564">
+          <circle cx="36" cy="67" r="4"/><circle cx="36" cy="108" r="4"/><circle cx="36" cy="149" r="4"/>
+          <circle cx="373" cy="67" r="4"/><circle cx="373" cy="149" r="4"/>
+        </g>
+        <g fill="#151119" stroke="#f1a7ab" stroke-width="1.4">
+          <rect x="117" y="75" width="26" height="26" rx="4"/><rect x="117" y="115" width="26" height="26" rx="4"/>
+          <rect x="188" y="76" width="24" height="24" rx="4"/><rect x="188" y="116" width="24" height="24" rx="4"/>
+          <circle cx="270" cy="88" r="5"/><circle cx="270" cy="128" r="5"/>
+        </g>
+        <g fill="#c8aeb9" font-size="9.5">
+          <text x="17" y="57">PYTHON</text><text x="17" y="97">C++</text><text x="17" y="139">RUST</text>
+          <text x="310" y="57">SERVICES</text><text x="310" y="139">SYSTEMS</text>
+        </g>
+        <text x="16" y="177" font-size="10" fill="#897783">APIs · DATA · LINUX · TOOLING</text>
+        <rect x="392" y="166" width="4" height="12" rx="1" fill="#d55564"/>
+      </g>
+    </g>
+  </g>
+</svg>
